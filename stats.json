@@ -1,30 +1,37 @@
 {
   "brand": "®️SHΞN™ᴢᴇʀᴏ",
-  "updated": "2026-12-01T06:01:33Z",
+  "updated": "2026-12-02T01:48:08Z",
   "nodes": 200,
   "protocols": {
-    "vless": 171,
-    "hysteria2": 29
+    "vless": 155,
+    "hysteria2": 45
   },
-  "countries": 7,
-  "best_latency_ms": 55.10307299999795,
-  "best_speed_mbps": 27.1,
+  "countries": 14,
+  "best_latency_ms": 73.79292699999951,
+  "best_speed_mbps": 25.09,
   "min_speed_kbps": 800.0,
-  "slowest_speed_kbps": 3111.6,
+  "slowest_speed_kbps": 2191.1,
   "flags": {
-    "🇺🇸": 150,
-    "🇩🇪": 7,
-    "🇫🇷": 10,
-    "🇳🇱": 20,
+    "🇺🇸": 127,
+    "🇨🇦": 2,
+    "🇬🇧": 3,
+    "🇳🇱": 19,
+    "🇫🇷": 4,
     "🇯🇵": 1,
-    "🇬🇧": 1,
-    "🇸🇬": 11
+    "🇸🇬": 31,
+    "🇩🇪": 6,
+    "🇵🇱": 2,
+    "🇫🇮": 1,
+    "🇨🇭": 1,
+    "🇭🇰": 1,
+    "🇪🇸": 1,
+    "🇰🇷": 1
   },
   "sources": 42,
-  "collected": 29304,
-  "unique": 9133,
-  "tcp_alive": 4218,
+  "collected": 29445,
+  "unique": 9246,
+  "tcp_alive": 4306,
   "hy2_tested": 400,
-  "probed_alive": 814,
-  "build_seconds": 1206.0
+  "probed_alive": 785,
+  "build_seconds": 1046.0
 }
